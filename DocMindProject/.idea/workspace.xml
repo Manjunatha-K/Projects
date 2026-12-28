@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="d32d052c-e54f-44be-83e5-77c7349f82c0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/src/App.css" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/src/App.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Video streaming App/stream-frontend/vite.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/../Video streaming App/stream-frontend/vite.config.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="3O6H2e6V7KSAkNaUrPORR5gTalk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "project/videoStreaming",
+    "last_opened_file_path": "C:/GitHub/Projects/DocMindProject"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d32d052c-e54f-44be-83e5-77c7349f82c0" name="Changes" comment="" />
+      <created>1798456892364</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798456892364</updated>
+    </task>
+    <servers />
+  </component>
+</project>
